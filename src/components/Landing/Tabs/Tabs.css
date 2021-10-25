@@ -1,0 +1,148 @@
+.table-top-right-elements {
+  align-items: center;
+  justify-content: end;
+  display: flex;
+}
+.VyzmoCampaign_Tabs {
+  justify-content: space-between;
+}
+.home-page .nav-tabs .nav-link {
+  color: #000000;
+  font-weight: 700;
+  width: 33%;
+  display: flex;
+  align-items: center;
+  background-color: #fafafa;
+  border-radius: 10px 10px 0px 0px;
+}
+
+.home-page .nav-tabs a i {
+  font-size: 30px;
+  padding-right: 6px;
+}
+
+.home-page .nav-tabs .nav-item.show .nav-link,
+.nav-tabs .nav-link.active {
+  color: #007bff;
+  background-color: #ffffff;
+}
+
+.home-page .table-wrapper {
+  background-color: #ffffff;
+  border-radius: 8px;
+  height: 66vh;
+  border: 1px solid #00000010;
+}
+
+.home-page table {
+  background-color: #ffffff;
+}
+
+.home-page table .slider {
+  background-color: #cfdec6;
+  border: none;
+}
+
+.home-page .table-responsive {
+  max-height: 280px;
+  overflow: auto;
+}
+
+.home-page .drafts-review {
+  text-align: right;
+}
+
+.home-page table .slider:before {
+  background-color: #606770;
+}
+
+.page-content .inner-content .right-sidebar .preview .tab-inner-content {
+  padding: 10px;
+}
+
+.page-content
+  .inner-content
+  .right-sidebar
+  .preview
+  .tab-inner-content
+  .tab-preview {
+  background-color: #ffffff;
+  border-radius: 12px;
+  height: 300px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.page-content
+  .inner-content
+  .right-sidebar
+  .preview
+  .tab-inner-content
+  .tab-content-header {
+  display: flex;
+  align-items: center;
+}
+
+.page-content
+  .inner-content
+  .right-sidebar
+  .preview
+  .preview-inner-content
+  .tabs-area {
+  background: #ffffff;
+  padding: 4px;
+  height: 400px;
+  overflow: auto;
+}
+
+.page-content
+  .inner-content
+  .right-sidebar
+  .preview
+  .preview-inner-content
+  .tabs-area
+  ul
+  li {
+  padding: 4px;
+}
+
+.page-content
+  .inner-content
+  .right-sidebar
+  .preview
+  .preview-inner-content
+  .tabs-area
+  ul
+  li
+  a {
+  padding: 50px 24px;
+  background: #f2f3f5;
+}
+
+.page-content
+  .inner-content
+  .right-sidebar
+  .preview
+  .preview-inner-content
+  .tabs-area
+  ul
+  li
+  a
+  i {
+  color: rgb(141, 148, 158);
+}
+.tab {
+  display: none;
+}
+.Switch-button-wrapper{
+  display: flex;
+  align-items: center;
+}
+.table-top-right-elements .Tab-dropdown{
+  margin-left: 5px;
+}
+.table-top-left-elements button{
+  margin-right: 5px;
+}
+
+

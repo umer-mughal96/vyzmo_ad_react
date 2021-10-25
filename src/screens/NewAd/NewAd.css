@@ -1,0 +1,267 @@
+
+/* ad page */
+
+.page-content .inner-content .inner-main {
+    padding-right: 0px;
+  }
+  
+  .page-content .inner-content .account-selection {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .page-content .inner-content #instantexperienceshow {
+    display: none;
+  }
+  
+  .page-content .inner-content .ad-setup .form-check {
+    display: flex;
+    align-items: start;
+    padding-bottom: 10px;
+  }
+  
+  .page-content .inner-content .right-sidebar .verify-changes-box {
+    border-left: 6px solid red;
+  }
+  
+  .page-content
+    .inner-content
+    .right-sidebar
+    .verify-changes
+    .dropdown-toggle:after {
+    content: none;
+  }
+  
+  .page-content
+    .inner-content
+    .right-sidebar
+    .verify-changes
+    .verify-changes-content {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .page-content
+    .inner-content
+    .right-sidebar
+    .verify-changes
+    .dropdown
+    .dropdown-menu {
+    position: absolute;
+    transform: translate3d(-118px, 38px, 0px) !important;
+  }
+  
+  .page-content .inner-content .right-sidebar .preview #previewcontent {
+    display: none;
+  }
+  
+  .page-content .inner-content .right-sidebar .preview #previewmessage {
+    display: none !important;
+  }
+  
+  .page-content
+    .inner-content
+    .right-sidebar
+    .preview
+    .dropdown
+    .dropdown-menu
+    h6 {
+    padding: 0.25rem 1.5rem;
+  }
+  
+  .page-content .inner-content .right-sidebar .preview .preview-subheader {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .page-content .inner-content .right-sidebar .preview .preview-inner-content {
+    background: #f2f3f5;
+  }
+  
+  .page-content .inner-content .right-sidebar .preview .dropdown .dropdown-menu {
+    transform: translate3d(-196px, 38px, 0px) !important;
+  }
+  
+  .ad .inner-content .form-check-label {
+    padding-left: 24px;
+    padding-top: 2px;
+  }
+  
+  .custom-dropdown-header {
+    padding: 0.25rem 1.5rem;
+  }
+  
+  /* Style the form */
+  
+  #regForm {
+    background-color: #ffffff;
+    min-width: 300px;
+  }
+  
+  /* Style the input fields */
+  
+  /* #regForm .tab input {
+    padding: 10px;
+    width: 100%;
+    font-size: 17px;
+    font-family: Raleway;
+    border: 1px solid #aaaaaa;
+    } */
+  
+  /* Mark input boxes that gets an error on validation: */
+  
+  input.invalid {
+    background-color: #ffdddd;
+  }
+  
+  /* Hide all steps by default: */
+  
+  
+  /* Make circles that indicate the steps of the form: */
+  
+  .step {
+    height: 15px;
+    width: 15px;
+    margin: 0 2px;
+    background-color: #bbbbbb;
+    border: none;
+    border-radius: 50%;
+    display: inline-block;
+    opacity: 0.5;
+  }
+  
+  /* Mark the active step: */
+  
+  .step.active {
+    opacity: 1;
+  }
+  
+  /* Mark the steps that are finished and valid: */
+  
+  .step.finish {
+    background-color: #04aa6d;
+  }
+  
+  .payment-popup .modal-dialog {
+    max-width: 600px;
+  }
+  
+  .payment-popup .modal-dialog .modal-content .modal-footer {
+    display: block;
+  }
+  
+  .payment-popup form .custom-radio {
+    padding-left: 0px;
+    padding: 40px 0px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .payment-popup form .custom-radio .form-check-input {
+    right: 0;
+    width: 24px;
+    height: 24px;
+  }
+  
+  .payment-popup form .custom-check {
+    display: flex;
+    align-items: center;
+  }
+  
+  .payment-popup form .custom-check label {
+    padding-left: 16px;
+  }
+  
+  .payment-popup form #ad-credit-claim-content {
+    background-color: rgb(240, 242, 245);
+    padding: 10px;
+    border-radius: 8px;
+    display: none;
+    margin: 10px 0px;
+  }
+  
+  .payment-popup .custom-modal-header {
+    border-bottom: 1px solid #e9ecef;
+    padding: 20px 0px;
+  }
+  
+  .payment-popup .custom-modal-header button {
+    background: #e4e6eb;
+    border-radius: 50%;
+  }
+  
+  .payment-popup .close {
+    width: 40px;
+    top: 10px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .payment-popup .modal-dialog .modal-content h2,
+  .payment-popup .modal-dialog .modal-content h3 {
+    font-size: 20px;
+  }
+  
+  .payment-popup .custom-modal-header h2 {
+    text-align: center;
+  }
+  
+  .payment-popup .modal-dialog .modal-content .modal-body {
+    padding-top: 0px;
+  }
+  
+  .payment-popup .modal-dialog .modal-content .modal-body .business-tax-info {
+    padding: 16px 0px;
+    border-bottom: 1px solid #e9ecef;
+  }
+  
+  .payment-popup .modal-dialog .modal-content .modal-footer .footer-btns {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+  }
+  
+  .payment-popup
+    .modal-dialog
+    .modal-content
+    .modal-footer
+    .footer-btns
+    button:first-child {
+    margin-right: 10px;
+  }
+  
+  .payment-popup .modal-dialog .modal-content .modal-footer .footer-top {
+    max-width: 410px;
+    margin: auto;
+    text-align: center;
+  }
+  
+  .payment-popup .modal-dialog .modal-content .modal-footer .footer-top i {
+    color: #8a8d91;
+  }
+  
+  .payment-popup .modal-dialog .modal-content .modal-footer .footer-top a {
+    color: #8a8d91;
+    font-weight: 700;
+  }
+  
+  .payment-popup .modal-dialog .modal-content .card-details input {
+    padding: 16px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+  }
+  
+  .payment-popup .modal-dialog .modal-content .card-details .group-fields {
+    display: flex;
+  }
+  
+  .payment-popup .modal-dialog .modal-content .card-details .group-fields input {
+    width: 30%;
+  }
+  
+  .payment-popup .modal-dialog .modal-content .card-details .group-fields input {
+    margin-right: 8px;
+  }
+  
+  /*  ad page */

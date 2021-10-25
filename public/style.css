@@ -1,0 +1,576 @@
+@font-face {
+  font-family: "Poppins-Regular";
+  src: url(assets/Poppins/Poppins-Regular.ttf);
+}
+@font-face {
+  font-family: "Poppins-SemiBold";
+  src: url(assets/Poppins/Poppins-SemiBold.ttf);
+}
+@font-face {
+  font-family: "Poppins-Thin";
+  src: url(assets/Poppins/Poppins-Thin.ttf);
+}
+@font-face {
+  font-family: "Poppins-Light";
+  src: url(assets/Poppins/Poppins-Light.ttf);
+}
+@font-face {
+  font-family: "Poppins-Bold";
+  src: url(assets/Poppins/Poppins-Bold.ttf);
+}
+@font-face {
+  font-family: "Poppins-Medium";
+  src: url(assets/Poppins/Poppins-Medium.ttf);
+}
+#root {
+  margin: 0;
+  background-color: rgb(242, 242, 242);
+  text-align: left;
+}
+
+.page-content {
+  width: 100%;
+}
+
+/* width */
+
+.home-page ::-webkit-scrollbar {
+  width: 7px;
+}
+
+/* Track */
+
+.home-page ::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+/* Handle */
+
+.home-page ::-webkit-scrollbar-thumb {
+  background: #c2c2c2;
+  border-radius: 4px;
+}
+
+/* Handle on hover */
+
+.home-page ::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+#root .btn:focus {
+  box-shadow: none;
+}
+
+#root .form-control:focus {
+  box-shadow: none;
+  border-color: #023e8a;
+}
+a:hover {
+  text-decoration: none;
+}
+
+/* Globel */
+*{
+  font-family: "Poppins-Regular";
+  font-size: 14px;
+}
+body .btn:focus{
+  box-shadow: none;
+}
+.vyzmo-btn {
+  color: white;
+  background-color: #023e8a;
+}
+.vyzmo-btn:hover{
+  color: white;
+}
+#root .vyzmo-dropdown {
+  /* width: 100%; */
+  outline: none;
+  color: white;
+  border: 1px solid #023e8a;
+  background-color: #023e8a;
+}
+#content .home-page .VyzmoCampaign_Tabs .nav-link.active {
+  color: white;
+  background-color: #023e8a;
+}
+#content .home-page .VyzmoCampaign_Tabs .nav-link {
+  color: #023e8a;
+  border: 1px solid #023e8a;
+}
+#root select {
+  border: 1px solid #023e8a;
+}
+#root input {
+  border: 1px solid #023e8a;
+}
+.vyzmo-modal-title{
+  font-size: 16px;
+  font-family: "Poppins-Medium";
+}
+.vyzmo-modal-body p{
+  font-size: 14px;
+  font-family: "Poppins-Regular";
+}
+.box {
+  background-color: #ffffff;
+  box-shadow: rgb(0 0 0 / 10%) 0px 0px 4px, rgb(0 0 0 / 10%) 0px 0px 1px;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 15px 0px;
+}
+.admanager-sidebar {
+  background: #616162;
+  box-shadow: -2px 2px 4px -1px rgb(0 0 0 / 20%);
+  width: 54px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.admanager-sidebar ul li a {
+  background-color: #818181;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 10px;
+  display: block;
+}
+
+.admanager-sidebar ul li.active>a {
+  background-color: #818181;
+  color: #ffffff;
+}
+
+.admanager-sidebar.active ul.components li {
+  padding: 4px;
+  text-align: center;
+  width: 50px;
+}
+.new-campaign header .right-arrow {
+  color: rgba(0, 0, 0, 0.548);
+  font-size: 14px;
+}
+
+.new-campaign header {
+  background-color: #ffffff;
+  padding: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.new-campaign header .active {
+  background-color: #edf5ff;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.new-campaign header .header-top-content .in-draft {
+  display: flex;
+  align-items: center;
+}
+
+.new-campaign header .header-top-content .in-draft label {
+  margin-bottom: 0px;
+}
+
+header .header-top-content .in-draft .dropdown {
+  margin-left: 6px;
+}
+
+.new-campaign header .header-top-content .in-draft .dropdown .dropdown-menu {
+  position: absolute;
+  transform: translate3d(-130px, 35px, 0px) !important;
+}
+
+.new-campaign header .header-top-content .in-draft .dropdown-toggle:after {
+  content: none;
+}
+
+.new-campaign header .header-top-content a {
+  text-decoration: none;
+}
+
+.new-campaign header .switch .slider {
+  background-color: rgb(229, 229, 229);
+}
+
+.new-campaign header .switch .slider:before {
+  background-color: #606770;
+}
+.page-content .inner-content .budget-rate-input {
+  display: flex;
+  margin: 5px 0px 10px 0px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.page-content .inner-content .budget-rate-input .input-wrapper {
+  width: 49%;
+}
+/* Globel */
+#root h1 {
+  font-size: 20px;
+}
+
+#root h2 {
+  font-size: 16px;
+}
+
+#root h3 {
+  font-size: 16px;
+}
+
+#root h6 {
+  font-size: 15px;
+}
+
+.custom-btn {
+  border-radius: 6px;
+  background-color: rgb(0, 0, 0, 0.05);
+}
+
+.navbar-toggler-icon {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  vertical-align: middle;
+  content: "";
+  background: no-repeat center center;
+  background-size: 100% 100%;
+}
+
+.campaigns-dropdown select {
+  width: 300px;
+}
+
+.home-page select {
+  width: 100%;
+  padding: 6px;
+}
+
+.home-page .search-field-wrap {
+  position: relative;
+}
+
+.home-page .search-field-wrap input {
+  padding: 8px 30px;
+  border-radius: 10px;
+}
+
+.home-page .search-field-wrap i {
+  position: absolute;
+  top: 28%;
+  padding-right: 10px;
+  padding-left: 10px;
+  color: #00000063;
+}
+
+.campaigns-dropdown select {
+  max-width: 250px;
+  border-radius: 8px;
+  border: 1px solid #00000036;
+}
+
+
+.home-page .create-btn {
+  color: #ffffff;
+}
+
+.home-page .link {
+  color: blue;
+}
+
+.home-page .footer-row .result {
+  font-weight: bold;
+}
+
+.custom-checkbox {
+  width: 26px;
+  height: 22px;
+  border-radius: 4px;
+}
+
+.success-btn {
+  background: rgb(99 190 7);
+  border-color: rgb(99 190 9);
+  color: #fff;
+}
+
+.success-color {
+  color: #98d66d;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 38px;
+  height: 22px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ffffff;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+  border: 1px solid #00000045;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 17px;
+  width: 17px;
+  left: 2px;
+  bottom: 2px;
+  background-color: #404040;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: #edf5ff;
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px #000000;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(14px);
+  -ms-transform: translateX(14px);
+  transform: translateX(14px);
+  background-color: #3578e5 !important;
+}
+
+/* Rounded sliders */
+
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
+.home-page .drafts-review .dropdown .dropdown-menu {
+  transform: translate3d(-144px, 38px, 0px);
+}
+
+.home-page .drafts-review .dropdown-toggle:after {
+  content: none;
+}
+.drafts-review button {
+  margin: 0px 0px 0px 5px;
+}
+
+.home-page .dropdown .dropdown-subtitle {
+  padding: 0.25rem 1.5rem;
+  margin-bottom: 0px;
+}
+
+.home-page .right-dropdown .dropdown-menu {
+  transform: translate3d(-96px, 38px, 0px) !important;
+}
+
+/* .modal .close {
+  position: absolute;
+  right: 14px;
+  width: 30px;
+  top: 10px;
+}
+
+.modal .close span {
+  font-size: 34px;
+} */
+
+
+/* footer */
+
+footer {
+  background-color: #ffffff;
+  padding: 16px;
+  position: sticky;
+  bottom: 0px;
+  width: 100%;
+}
+
+footer .footer-content {
+  display: flex;
+  justify-content: space-between;
+}
+
+footer .footer-content a:hover {
+  color: #ffffff;
+}
+
+/* footer */
+
+/* Extra large devices (large desktops, 1200px and up) */
+
+@media (min-width: 1200px) {
+  .campaigns-dropdown {
+    display: flex;
+  }
+  .table-top-right-elements {
+    text-align: right;
+  }
+}
+
+/* Large devices (desktops, 992px and up) */
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+}
+
+/* Medium devices (tablets, 768px and up) */
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .sidebar {
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    height: 100%;
+  }
+  .sidebar.active ~ #content {
+    margin-left: 60px;
+  }
+  /* .sidebar .sidebarCollapse {
+    display: none;
+  } */
+  .home-page .nav-tabs .nav-link {
+    width: 28%;
+  }
+  .home-page .table-wrapper .table-top-left-elements {
+    padding-bottom: 10px;
+  }
+  .campaign-structure {
+    display: none;
+  }
+  .page-content .inner-content .inner-main {
+    padding-right: 16px;
+  }
+}
+
+/* Mobile Devices */
+
+@media screen and (max-width: 767.98px) {
+  .sidebar {
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    height: 100%;
+  }
+  .sidebar.active ~ #content {
+    margin-left: 60px;
+  }
+  .sidebar ul li a.sidebarCollapse {
+    display: none;
+  }
+  button {
+    font-size: 14px !important;
+  }
+  .campaigns-dropdown select {
+    max-width: 100%;
+  }
+  .home-page .nav-tabs .nav-link {
+    width: 100%;
+  }
+  .home-page .table-wrapper .dropdown-item {
+    white-space: normal;
+  }
+  .home-page .table-wrapper .table-top-left-elements {
+    padding-bottom: 10px;
+  }
+  .home-page .table-wrapper .table-top-right-elements {
+    padding-bottom: 10px;
+  }
+  .home-page .table-wrapper .btn {
+    margin-bottom: 10px;
+  }
+  .home-page .dropdown-item {
+    font-size: 14px;
+  }
+  .drafts-review .custom-btn {
+    margin-bottom: 6px;
+  }
+  .campaign-structure {
+    display: none;
+  }
+  .campaign-structure-btn {
+    display: none;
+  }
+  .page-content header .in-draft {
+    justify-content: flex-end;
+  }
+  .new-campaign input[type="radio"] {
+    width: 20px;
+    height: 20px;
+  }
+  .new-campaign header .header-top-content a {
+    display: inline-block;
+  }
+  .new-campaign header {
+    padding: 10px;
+  }
+  .new-campaign header .header-top-content {
+    padding-bottom: 10px;
+  }
+  .page-content .inner-content .budget-rate-input {
+    display: block;
+  }
+  .page-content .inner-content .budget-rate-input .input-wrapper {
+    width: 100%;
+  }
+  .page-content .inner-content .inner-main {
+    padding-right: 16px;
+  }
+}
+
+@media screen and (max-width: 575.98px) {
+  .new-campaign .header-top-content {
+    flex-direction: column-reverse;
+  }
+  .page-content .inner-content .account-selection {
+    display: block;
+    text-align: center;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+.inner-page-header{
+  background-color: #ffffff;
+  position: sticky;
+  padding: 16px;
+  z-index: 1000;
+  top: 0;
+}
+.header-top-content{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.in-draft{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

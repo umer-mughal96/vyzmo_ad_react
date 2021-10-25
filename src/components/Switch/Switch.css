@@ -1,0 +1,12 @@
+.Switch-button-main{
+    margin-left: 5px;
+}
+.Switch-button-main label{
+    margin: 0px; 
+    display: flex;
+    align-items: center;
+}
+/* #root .react-switch-bg{
+    background-color: #023e8a !important;
+    margin: 3px 0px !important;
+} */

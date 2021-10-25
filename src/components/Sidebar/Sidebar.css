@@ -1,0 +1,146 @@
+.sidebar {
+    min-width: 270px;
+    max-width: 270px;
+    background: #ffffff;
+    height: 100vh;
+    color: #000;
+    -webkit-transition: all 0.3s;
+    -o-transition: all 0.3s;
+    transition: all 0.3s;
+    position: sticky;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    z-index: 9;
+  }
+  
+  .sidebar.active {
+    min-width: 60px;
+    max-width: 60px;
+    text-align: center;
+  }
+  
+  .sidebar.active ul.components li {
+    font-size: 14px;
+  }
+  
+  .sidebar.active ul.components li a {
+    padding: 10px 0;
+    text-decoration: none;
+  }
+  
+  .sidebar.active ul.components li a span {
+    margin-right: 0;
+    display: block;
+    font-size: 24px;
+  }
+  
+  .sidebar.active .logo {
+    padding: 10px 0;
+  }
+  
+  .sidebar.active .footer {
+    display: none;
+  }
+  
+  .sidebar .logo {
+    display: block;
+    color: #fff;
+    font-weight: 900;
+    padding: 10px 30px;
+    -webkit-transition: 0.3s;
+    -o-transition: 0.3s;
+    transition: 0.3s;
+  }
+  
+  .sidebar ul.components {
+    -webkit-transition: 0.3s;
+    -o-transition: 0.3s;
+    transition: 0.3s;
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    .sidebar ul.components {
+      -webkit-transition: none;
+      -o-transition: none;
+      transition: none;
+    }
+  }
+  
+  .sidebar ul li {
+    font-size: 16px;
+  }
+  
+  .sidebar ul li>ul {
+    margin-left: 10px;
+  }
+  
+  .sidebar ul li>ul li {
+    font-size: 14px;
+  }
+  
+  .sidebar ul li a {
+    color: #000;
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+  }
+  
+  .sidebar ul li a span {
+    margin-right: 15px;
+  }
+  
+  @media (max-width: 991.98px) {
+    .sidebar ul li a span {
+      display: block;
+    }
+  }
+  
+  .sidebar ul li.active>a {
+    background: transparent;
+    color: #000;
+  }
+  
+  @media (max-width: 991.98px) {
+    .sidebar {
+      min-width: 60px;
+      max-width: 60px;
+      text-align: center;
+      margin-left: -60px !important;
+    }
+    .sidebar.active {
+      margin-left: 0 !important;
+    }
+  }
+  
+  .sidebar ul li {
+    position: relative;
+    width: 100%;
+    list-style: none;
+  }
+  
+  .sidebar ul li a .icon {
+    position: relative;
+    display: block;
+    min-width: 60px;
+    text-align: center;
+  }
+  
+  .sidebar ul li a .icon i {
+    font-size: 24px;
+  }
+  
+  .sidebar ul li a .title {
+    position: relative;
+    display: block;
+    padding: 0px 10px;
+    height: 60px;
+    line-height: 60px;
+    text-align: center;
+  }

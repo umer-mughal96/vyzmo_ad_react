@@ -1,0 +1,22 @@
+.schedule-input-row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.schedule-input-collum{
+    width: 49%;
+}
+.creative-switch-btn{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+@media only screen and (max-width:600px){
+    .schedule-input-row{
+        display: block;
+    }
+    .schedule-input-collum{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}

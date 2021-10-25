@@ -1,0 +1,121 @@
+/* new campaign page */
+  .campaign-structure {
+    background-color: #ffffff;
+    color: #000;
+    min-width: 294px;
+    max-width: 294px;
+    position: sticky;
+    top: 0;
+    height: 100vh
+  }
+  
+  .campaign-structure ul li.active {
+    background-color: #edf5ff;
+  }
+  
+  .campaign-structure ul li {
+    padding: 10px;
+    background-color: rgba(245, 252, 237, 1);
+  }
+  
+  .campaign-structure ul li a {
+    color: #000000;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .campaign-structure ul li a .fa-ellipsis-h {
+    color: rgba(0, 0, 0, 0.349);
+  }
+  
+  .campaign-structure ul li.active a i:first-child {
+    color: blue;
+  }
+  .new-campaign .header-top-content {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .new-campaign input[type="radio"] {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .new-campaign .form-check-label {
+    padding-left: 10px;
+    padding-top: 4px;
+  }
+  
+  .new-campaign .form-check {
+    display: flex;
+    align-items: center;
+    padding-bottom: 10px;
+  }
+  
+  .new-campaign .campaign-details .announcement-icon-wrap {
+    border: 1px solid #007bff;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 40px;
+    margin-bottom: 16px;
+  }
+  
+  .new-campaign .campaign-details .fa-bullhorn {
+    color: #007bff;
+    font-size: 30px;
+    margin: auto;
+  }
+  
+  .new-campaign .campaign-details h6 {
+    color: rgba(0, 0, 0, 0.479);
+  }
+  
+  .page-content .edit-panel {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+  }
+  
+  .page-content .edit-panel:hover {
+    background-color: #0000002a;
+    border-radius: 6px;
+  }
+  
+  .edit-link {
+    display: none;
+  }
+  
+  .page-content .edit-panel:hover .edit-link {
+    display: block;
+  }
+  
+  .publish-draft-items-popup .modal-content {
+    padding: 16px;
+  }
+  
+  .publish-draft-items-popup .modal-footer {
+    padding-bottom: 0px;
+  }  
+  
+  
+  .page-content .inner-content .create-template-input-wrapper {
+    display: flex;
+    align-items: center;
+  }
+  
+  .page-content .inner-content .create-template-input-wrapper input {
+    width: 75%;
+    margin-right: 20px;
+  }
+  .create-template-input-wrapper span{
+    color: #023e8a;
+    cursor: pointer;
+  }
+  /* new campaign page */

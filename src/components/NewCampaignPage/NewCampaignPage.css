@@ -1,0 +1,28 @@
+.abtest-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#ab-test-show-content {
+    background-color: #f7f7f7;
+    padding: 10px;
+    border-radius: 10px;
+}
+#root .Campaign-Budget-subtitle{
+    font-size: 13px;
+}
+#root .strategy-bid-Camapign{
+    font-family: "Poppins-SemiBold";
+    font-size: 15px;
+    margin: 5px 0px;
+}
+#root .campaign-budget-heading{
+    margin-bottom: 10px;
+}
+.Campaign-B-m-option-heading{
+    color: #023e8a;
+    cursor: pointer;
+}
+.Campaign-B-m-option-heading i{
+    margin: 0px 0px 0px 2px;
+}

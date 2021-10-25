@@ -1,0 +1,54 @@
+.templete-box{
+    display: flex;
+    padding: 10px 10px;
+    align-items: center;
+    background: #f2f2f2;
+    border: 1px solid #dadde1;
+}
+.ad_component_btn{
+    background-color: #0000000d;
+}
+.add-component-modal-wrapper{
+    position: relative;
+}
+.campaign-inner-button-modal{
+    box-shadow: 0 0rem 0.5rem rgba(0,0,0,.15);
+    background-color: white;
+    padding: 5px;
+    position: absolute;
+    border-radius: 10px;
+    top: 3rem;
+    min-width: 230px;
+}
+.campaign-inner-button-modal ul{
+    padding: 0px;
+    margin: 0px;
+}
+.campaign-inner-button-modal ul li{
+    padding: 10px;
+    display: flex;
+    cursor: pointer;
+    list-style-type: none;
+    justify-content: space-between;
+}
+.campaign-inner-button-modal ul li:hover{
+    background-color: #f2f2f2;
+    border-radius: 10px;
+}
+.Campaigns-Fields-Inner-Modal-wrapper:hover .Campaigns-Fields-Inner-Modal{
+    display: block;
+    padding: 5px;
+}
+.Campaigns-Fields-Inner-Modal{
+    top: 0px;
+    display: none;
+    padding: 5px;
+    right: -165px;
+    position: absolute;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 0rem 0.5rem rgb(0 0 0 / 15%);
+}
+.existing_template_box{
+    position: relative;
+}
