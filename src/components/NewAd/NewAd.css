@@ -1,0 +1,67 @@
+.vyzmo-preview-add-box{
+    padding: 0px 0px 5px 0px;
+    border-radius: 8px;
+    background-color: white;
+}
+.vyzmo-preview-add-box .box{
+    width: 100%;
+}
+.vyzmo-preview-header{
+    display: flex;
+    padding: 15px 10px;
+    align-items: center;
+    justify-content: space-between;
+}
+.vyzmo-preview-header-buttons{
+    display: flex;
+    align-items: center;
+}
+.AdPreview-view-box-row{
+    display: flex;
+    align-items: center;
+}
+.AdPreview-view-box-colum{
+    width: 50%;
+}
+.view-Feeds-icons{
+    height: 24px;
+    width: 24px;
+}
+.view-Feeds-icons img{
+    width: 100%;
+    height: 100%;
+}
+.AdPreview-view-box{
+    background-color: #f2f2f2;
+    border: 1px solid gray;
+}
+/* .AdPreview-media-img{
+    max-height: 200px;
+} */
+.AdPreview-media-img img{
+    height: 100%;
+    width: 100%;
+}
+.AdPreview-view-box-colum{
+    padding: 10px 15px;
+}
+.view-Feeds-header{
+    display: flex;
+    margin-bottom: 10px;
+    align-items: center;
+}
+.AdPreview-feed-icon-headings{
+    line-height: 10px;
+    margin-left: 10px;
+}
+.AdPreview-feed-icon-headings h6{
+    margin-top: 5px;
+    margin-bottom: 0px;
+    line-height: 14px;
+    font-size: 14px;
+    font-family: "Poppins-Regular";
+}
+.Feeds-colum-gallery{
+    display: flex;
+    flex-wrap: wrap;
+}
