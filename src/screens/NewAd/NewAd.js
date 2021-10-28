@@ -2,7 +2,9 @@ import React from "react";
 import { Link } from "react-router-dom";
 import AddSetsSidebar from "../../components/AddSets/AddSetsSidebar";
 import AdmanagerSidebar from "../../components/AddSets/AdmanagerSidebar";
-import MaterialDesignSwitch from "../../components/Switch/Switch"
+import AdPreview from "../../components/NewAd/AdPreview";
+import MaterialDesignSwitch from "../../components/Switch/Switch";
+import "./NewAd.css";
 
 const NewAd = () => {
   return (
@@ -176,7 +178,10 @@ const NewAd = () => {
                             value="option1"
                             checked=""
                           />
-                          <label className="form-check-label" for="exampleRadios1">
+                          <label
+                            className="form-check-label"
+                            for="exampleRadios1"
+                          >
                             Single image or video
                             <p>
                               One image or video, or a slideshow with multiple
@@ -193,7 +198,10 @@ const NewAd = () => {
                             value="option1"
                             checked=""
                           />
-                          <label className="form-check-label" for="exampleRadios1">
+                          <label
+                            className="form-check-label"
+                            for="exampleRadios1"
+                          >
                             Carousel
                             <p>Two or more scrollable images or videos.</p>
                           </label>
@@ -207,7 +215,10 @@ const NewAd = () => {
                             value="option1"
                             checked=""
                           />
-                          <label className="form-check-label" for="exampleRadios1">
+                          <label
+                            className="form-check-label"
+                            for="exampleRadios1"
+                          >
                             Collection
                             <p>
                               A group of items that opens into a full screen
@@ -225,7 +236,10 @@ const NewAd = () => {
                             id="instant-experience-input"
                             onclick="full_screen_mobile_exp()"
                           />
-                          <label className="form-check-label" for="exampleCheck1">
+                          <label
+                            className="form-check-label"
+                            for="exampleCheck1"
+                          >
                             Add an Instant Experience
                           </label>
                         </div>
@@ -245,7 +259,13 @@ const NewAd = () => {
                               className="dropdown-menu"
                               aria-labelledby="dropdownMenuButton"
                               x-placement="bottom-start"
-                              style={{position: "absolute", transform: "translate3d(0px, 38px, 0px); top: 0px", left: "0px", willChange: "transform"}}
+                              style={{
+                                position: "absolute",
+                                transform:
+                                  "translate3d(0px, 38px, 0px); top: 0px",
+                                left: "0px",
+                                willChange: "transform",
+                              }}
                             >
                               <a className="dropdown-item" href="#">
                                 Action
@@ -402,335 +422,7 @@ const NewAd = () => {
                         </div>
                       </div>
                     </div>
-                    <div className="box">
-                      <div className="preview">
-                        <label className="switch">
-                          <input
-                            type="checkbox"
-                            id="preview"
-                            onclick="preview_sec()"
-                          />
-                          <span className="slider round"></span>
-                          <span id="previewmessage">Preview on</span>
-                        </label>
-                        <div
-                          id="previewcontent"
-                          className="pt-2 pb-1 preview-content"
-                        >
-                          <div className="preview-subheader">
-                            <div>
-                              <h2>13 Placements</h2>
-                            </div>
-                            <div>
-                              <button className="btn">View More Variations</button>
-                              <div className="dropdown btn-group">
-                                <button
-                                  className="btn dropdown-toggle"
-                                  type="button"
-                                  id="dropdownMenuButton"
-                                  data-toggle="dropdown"
-                                  aria-haspopup="true"
-                                  aria-expanded="false"
-                                >
-                                  <i className="far fa-external-link"></i>
-                                </button>
-                                <div
-                                  className="dropdown-menu"
-                                  aria-labelledby="dropdownMenuButton"
-                                  x-placement="bottom-start"
-                                //   style="position: absolute; transform: translate3d(0px, 38px, 0px); top: 0px; left: 0px; will-change: transform;"
-                                style={{position: "absolute", transform: "translate3d(0px, 38px, 0px); top: 0px", left: "0px", willChange: "transform"}}
-                                >
-                                  <h6>Share previews</h6>
-                                  <a className="dropdown-item" href="#">
-                                    <i className="fas fa-link pr-2"></i>Share a link
-                                  </a>
-                                  <div className="dropdown-divider"></div>
-                                  <h6>Preview on device</h6>
-                                  <a className="dropdown-item" href="#">
-                                    Send notification to Vyzmo
-                                  </a>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="preview-inner-content mt-2">
-                            <div className="row">
-                              <div className="col-md-12 col-lg-7 col-xl-7">
-                                <div className="tab-content" id="pills-tabContent">
-                                  <div
-                                    className="tab-pane fade show active"
-                                    id="fb-feed"
-                                    role="tabpanel"
-                                    aria-labelledby="pills-fb-tab"
-                                  >
-                                    <div className="tab-inner-content">
-                                      <div className="tab-content-header">
-                                        <div>
-                                          <i className="fab fa-Vyzmo fa-2x"></i>
-                                        </div>
-                                        <div className="pl-2">
-                                          <h2 className="mb-0">Vyzmo</h2>
-                                          <span>Feeds</span>
-                                        </div>
-                                      </div>
-                                      <div className="tab-preview">
-                                        <h2>Please select media for your ad</h2>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div
-                                    className="tab-pane fade"
-                                    id="insta-feed"
-                                    role="tabpanel"
-                                    aria-labelledby="pills-insta-feed-tab"
-                                  >
-                                    <div className="tab-inner-content">
-                                      <div className="tab-content-header">
-                                        <div>
-                                          <i className="fab fa-instagram fa-2x"></i>
-                                        </div>
-                                        <div className="pl-2">
-                                          <h2 className="mb-0">Instagram</h2>
-                                          <span>Feeds</span>
-                                        </div>
-                                      </div>
-                                      <div className="tab-preview">
-                                        <h2>Please select media for your ad</h2>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div
-                                    className="tab-pane fade"
-                                    id="fb-marketplace"
-                                    role="tabpanel"
-                                    aria-labelledby="pills-fb-marketplace-tab"
-                                  >
-                                    <div className="tab-inner-content">
-                                      <div className="tab-content-header">
-                                        <div>
-                                          <i className="fab fa-Vyzmo fa-2x"></i>
-                                        </div>
-                                        <div className="pl-2">
-                                          <h2 className="mb-0">Vyzmo</h2>
-                                          <span>Feeds</span>
-                                        </div>
-                                      </div>
-                                      <div className="tab-preview">
-                                        <h2>Please select media for your ad</h2>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div
-                                    className="tab-pane fade"
-                                    id="fb-stories"
-                                    role="tabpanel"
-                                    aria-labelledby="pills-fb-stories-tab"
-                                  >
-                                    Hi
-                                  </div>
-                                  <div
-                                    className="tab-pane fade"
-                                    id="insta-stories"
-                                    role="tabpanel"
-                                    aria-labelledby="pills-insta-stories-tab"
-                                  >
-                                    Hello
-                                  </div>
-                                  <div
-                                    className="tab-pane fade"
-                                    id="messenger-stories"
-                                    role="tabpanel"
-                                    aria-labelledby="pills-messenger-stories-tab"
-                                  >
-                                    Hi
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="col-md-12 col-lg-5 col-xl-5">
-                                <div className="tabs-area">
-                                  <div className="feeds">
-                                    <h2>Feeds</h2>
-                                    <ul
-                                      className="nav nav-pills mb-3"
-                                      id="pills-tab"
-                                      role="tablist"
-                                    >
-                                      <li className="nav-item" role="presentation">
-                                        <a
-                                          className="nav-link"
-                                          id="pills-fb-tab"
-                                          data-toggle="pill"
-                                          href="#fb-feed"
-                                          role="tab"
-                                          aria-controls="pills-home"
-                                          aria-selected="true"
-                                        >
-                                          <i className="fab fa-Vyzmo"></i>
-                                        </a>
-                                      </li>
-                                      <li className="nav-item" role="presentation">
-                                        <a
-                                          className="nav-link"
-                                          id="pills-insta-feed-tab"
-                                          data-toggle="pill"
-                                          href="#insta-feed"
-                                          role="tab"
-                                          aria-controls="pills-profile"
-                                          aria-selected="false"
-                                        >
-                                          <i className="fab fa-instagram"></i>
-                                        </a>
-                                      </li>
-                                      <li className="nav-item" role="presentation">
-                                        <a
-                                          className="nav-link"
-                                          id="pills-fb-marketplace-tab"
-                                          data-toggle="pill"
-                                          href="#fb-marketplace"
-                                          role="tab"
-                                          aria-controls="pills-contact"
-                                          aria-selected="false"
-                                        >
-                                          <i className="fab fa-Vyzmo"></i>
-                                        </a>
-                                      </li>
-                                    </ul>
-                                  </div>
-                                  <div className="stories-n-reels">
-                                    <h2>Stories and Reels</h2>
-                                    <ul
-                                      className="nav nav-pills mb-3"
-                                      id="pills-tab"
-                                      role="tablist"
-                                    >
-                                      <li className="nav-item" role="presentation">
-                                        <a
-                                          className="nav-link"
-                                          id="pills-fb-stories-tab"
-                                          data-toggle="pill"
-                                          href="#fb-stories"
-                                          role="tab"
-                                          aria-controls="pills-home"
-                                          aria-selected="true"
-                                        >
-                                          <i className="fab fa-Vyzmo"></i>
-                                        </a>
-                                      </li>
-                                      <li className="nav-item" role="presentation">
-                                        <a
-                                          className="nav-link"
-                                          id="pills-insta-stories-tab"
-                                          data-toggle="pill"
-                                          href="#insta-stories"
-                                          role="tab"
-                                          aria-controls="pills-profile"
-                                          aria-selected="false"
-                                        >
-                                          <i className="fab fa-instagram"></i>
-                                        </a>
-                                      </li>
-                                      <li className="nav-item" role="presentation">
-                                        <a
-                                          className="nav-link"
-                                          id="pills-messenger-stories-tab"
-                                          data-toggle="pill"
-                                          href="#messenger-stories"
-                                          role="tab"
-                                          aria-controls="pills-contact"
-                                          aria-selected="false"
-                                        >
-                                          <i className="fab fa-Vyzmo-messenger"></i>
-                                        </a>
-                                      </li>
-                                    </ul>
-                                  </div>
-                                  <div className="in-stream">
-                                    <h2>In Stream</h2>
-                                    <ul
-                                      className="nav nav-pills mb-3"
-                                      id="pills-tab"
-                                      role="tablist"
-                                    >
-                                      <li className="nav-item" role="presentation">
-                                        <a
-                                          className="nav-link"
-                                          id="pills-home-tab"
-                                          data-toggle="pill"
-                                          href="#pills-home"
-                                          role="tab"
-                                          aria-controls="pills-home"
-                                          aria-selected="true"
-                                        >
-                                          <i className="fab fa-Vyzmo"></i>
-                                        </a>
-                                      </li>
-                                      <li className="nav-item" role="presentation">
-                                        <a
-                                          className="nav-link"
-                                          id="pills-profile-tab"
-                                          data-toggle="pill"
-                                          href="#pills-profile"
-                                          role="tab"
-                                          aria-controls="pills-profile"
-                                          aria-selected="false"
-                                        >
-                                          <i className="fab fa-instagram"></i>
-                                        </a>
-                                      </li>
-                                    </ul>
-                                  </div>
-                                  <div className="search">
-                                    <h2>Search</h2>
-                                    <ul
-                                      className="nav nav-pills mb-3"
-                                      id="pills-tab"
-                                      role="tablist"
-                                    >
-                                      <li className="nav-item" role="presentation">
-                                        <a
-                                          className="nav-link"
-                                          id="pills-home-tab"
-                                          data-toggle="pill"
-                                          href="#pills-home"
-                                          role="tab"
-                                          aria-controls="pills-home"
-                                          aria-selected="true"
-                                        >
-                                          <i className="fab fa-Vyzmo"></i>
-                                        </a>
-                                      </li>
-                                    </ul>
-                                  </div>
-                                  <div className="search">
-                                    <h2>In-article</h2>
-                                    <ul
-                                      className="nav nav-pills mb-3"
-                                      id="pills-tab"
-                                      role="tablist"
-                                    >
-                                      <li className="nav-item" role="presentation">
-                                        <a
-                                          className="nav-link"
-                                          id="pills-home-tab"
-                                          data-toggle="pill"
-                                          href="#pills-home"
-                                          role="tab"
-                                          aria-controls="pills-home"
-                                          aria-selected="true"
-                                        >
-                                          <i className="fab fa-Vyzmo"></i>
-                                        </a>
-                                      </li>
-                                    </ul>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
+                    <AdPreview />
                   </div>
                 </div>
               </div>
